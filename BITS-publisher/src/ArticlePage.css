@@ -1,0 +1,123 @@
+/* =========================================================
+   ARTICLE PAGE — public published view
+   .reader-header, .reader-header-inner, .reader-header-logo-img,
+   .reader-header-name  come from App.css
+   .preview-article, .event-details etc. come from App.css
+========================================================= */
+
+.ap-shell {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* The copy-link button sits absolute-right inside the sticky header */
+.reader-header {
+  position: relative; /* anchor for the copy btn */
+}
+
+/* Row that holds logo + org name, centred inside the header */
+.reader-header-inner {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Logo sits left of the org name */
+.reader-header-logo-img {
+  height: 48px;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+}
+
+.ap-copy-btn {
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  height: 38px;
+  padding: 0 18px;
+  border: 1px solid #dce8ee;
+  border-radius: 8px;
+  background: white;
+  color: #496273;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.ap-copy-btn:hover {
+  background: #edf7fb;
+  border-color: #b5d9ea;
+}
+
+/* ── Scrollable area ────────────────────────────────────── */
+
+.ap-scroll {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px 80px;
+}
+
+/* Clamp width on small screens without breaking the inline style */
+.ap-scroll .preview-article {
+  max-width: 100%;
+}
+
+/* ── Loading ────────────────────────────────────────────── */
+
+.ap-loading {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #8aafc0;
+  font-size: 13px;
+}
+
+.ap-spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid #dceaf2;
+  border-top-color: #9dd8f2;
+  border-radius: 50%;
+  animation: ap-spin 0.7s linear infinite;
+}
+
+@keyframes ap-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Error ──────────────────────────────────────────────── */
+
+.ap-error-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #8aafc0;
+}
+
+.ap-error-icon {
+  font-size: 38px;
+  opacity: 0.35;
+}
+
+.ap-error-page h2 {
+  margin: 0;
+  font-size: 16px;
+  color: #496273;
+}

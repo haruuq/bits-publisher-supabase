@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a1530" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <title>Bedan Information Technology Society (BITS) | San Beda College Alabang</title>
+    <meta
+      name="description"
+      content="The Bedan Information Technology Society (BITS) is the official student organization of the Department of Information Technology under the School of Engineering and Technology at San Beda College Alabang."
+    />
+    <meta property="og:site_name" content="Bedan Information Technology Society (BITS)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Bedan Information Technology Society (BITS)" />
+    <meta
+      property="og:description"
+      content="Official student organization of the Department of Information Technology, San Beda College Alabang."
+    />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Diagnostic: if the app crashes before anything is drawn, show the error instead of a blank white page.
+      (function () {
+        function show(message) {
+          var root = document.getElementById("root");
+          if (!root || root.childNodes.length) return;
+          var box = document.createElement("pre");
+          box.style.cssText = "margin:16px;padding:16px;white-space:pre-wrap;font:14px/1.5 monospace;color:#7a0000;background:#fff0f0;border:1px solid #e0a0a0;border-radius:8px";
+          box.textContent = "The site could not start:\n\n" + message;
+          document.body.appendChild(box);
+        }
+        window.addEventListener("error", function (e) { setTimeout(function () { show(String((e.error && (e.error.stack || e.error.message)) || e.message)); }, 300); });
+        window.addEventListener("unhandledrejection", function (e) { setTimeout(function () { show(String((e.reason && (e.reason.stack || e.reason.message)) || e.reason)); }, 300); });
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

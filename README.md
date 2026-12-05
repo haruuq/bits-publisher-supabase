@@ -1,1 +1,0 @@
-# bits-publisher-supabase
